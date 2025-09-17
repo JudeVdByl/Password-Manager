@@ -1,6 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox
 import random
+import pyperclip
 
 
 
@@ -50,6 +51,7 @@ def password_create():
     random.shuffle(password_list)
     password = "".join(password_list)
     password_entry.insert(0, f"{password}")
+    pyperclip.copy(password)
 
 def save_to_file():
     website = website_entry.get().strip()
